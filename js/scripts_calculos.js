@@ -5,7 +5,6 @@
  */
 
 const calculoPercentual = (valor) => {
-
     let valorCalculado = 0.0
 
     if (valor <= 100){
@@ -18,3 +17,6 @@ const calculoPercentual = (valor) => {
 
     return valorCalculado
 }
+
+export{calculopercentual}
+

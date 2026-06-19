@@ -1,4 +1,4 @@
-
+import {calculopercentual} from "./scripts_calculos.js"
 function mensagem(){
 console.log('Uma mensagem')
     }
@@ -90,6 +90,7 @@ const sorteio = setInterval(()=> {
         console.log('-------> SORTEIO ENCERRADO <------')
 
 
+
         divNumSorteio.innerHTML += `-------->SORTEIO ENCERRADO<-----<BR>
         TOTAL DE NÚMEROS GERADOS: ${contVolta} <br>
         TOTAL DE NÚMEROS PAR: ${contPar} <br>
@@ -100,3 +101,7 @@ const sorteio = setInterval(()=> {
         numSorteado = 0
     }
 }, 2000)
+
+
+//CHAMANDO A FUNÇÃO DE OUTRO ARQUIVO 
+console.log('CÁLCULO DA FUNÇÃO calculoPercentual DO ARQUIVO scripts_calculo. js --->',calculopercentual(750))
